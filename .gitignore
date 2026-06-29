@@ -1,0 +1,31 @@
+# Godot
+.godot/
+*.import
+*.translation
+import/
+*.godot
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.userprefs
+
+# Logs
+*.log
